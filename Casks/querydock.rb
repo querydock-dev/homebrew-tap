@@ -1,6 +1,6 @@
 cask "querydock" do
-  version "1.0.3"
-  sha256 "5aa36aac0cadbb082e894a660b4e8c3b0fa054d47d94dd2a4375e3106b656aa2"
+  version "1.0.4"
+  sha256 "7f726aae0cc0815a440b0e51ac8fc18c6e70557fd33c82493ad0163c97dd9133"
 
   url "https://github.com/querydock-dev/querydock-releases/releases/download/v#{version}/QueryDock_#{version}_universal.dmg"
   name "QueryDock"
